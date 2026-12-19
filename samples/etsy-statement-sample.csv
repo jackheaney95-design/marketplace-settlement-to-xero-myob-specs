@@ -1,0 +1,60 @@
+Date,Type,Title,Info,Currency,Amount,Fees & Taxes,Net,Tax Details
+"November 2, 2026",Sale,Payment for Order #3401882100,Order #3401882100,AUD,A$47.00,--,A$47.00,--
+"November 2, 2026",Fee,Transaction fee: Botanical print A3,Order #3401882100,AUD,--,-A$2.28,-A$2.28,--
+"November 2, 2026",Fee,Transaction fee: Shipping,Order #3401882100,AUD,--,-A$0.78,-A$0.78,--
+"November 2, 2026",Fee,Processing fee,Order #3401882100,AUD,--,-A$1.66,-A$1.66,--
+"November 2, 2026",Tax,GST: Transaction fee,Order #3401882100,AUD,--,-A$0.31,-A$0.31,--
+"November 2, 2026",Tax,GST: Processing fee,Order #3401882100,AUD,--,-A$0.17,-A$0.17,--
+"November 2, 2026",Fee,Listing fee,Listing #1650000000,AUD,--,-A$0.30,-A$0.30,--
+"November 5, 2026",Sale,Payment for Order #3401882117,Order #3401882117,AUD,A$44.00,--,A$44.00,--
+"November 5, 2026",Fee,Transaction fee: Botanical print A3,Order #3401882117,AUD,--,-A$2.28,-A$2.28,--
+"November 5, 2026",Fee,Transaction fee: Shipping,Order #3401882117,AUD,--,-A$0.59,-A$0.59,--
+"November 5, 2026",Fee,Processing fee,Order #3401882117,AUD,--,-A$1.57,-A$1.57,--
+"November 5, 2026",Tax,GST: Transaction fee,Order #3401882117,AUD,--,-A$0.29,-A$0.29,--
+"November 5, 2026",Tax,GST: Processing fee,Order #3401882117,AUD,--,-A$0.16,-A$0.16,--
+"November 5, 2026",Fee,Listing fee,Listing #1650000001,AUD,--,-A$0.30,-A$0.30,--
+"November 8, 2026",Sale,Payment for Order #3401882134,Order #3401882134,AUD,A$51.00,--,A$51.00,--
+"November 8, 2026",Fee,Transaction fee: Hand-thrown ceramic mug,Order #3401882134,AUD,--,-A$2.73,-A$2.73,--
+"November 8, 2026",Fee,Transaction fee: Shipping,Order #3401882134,AUD,--,-A$0.59,-A$0.59,--
+"November 8, 2026",Fee,Processing fee,Order #3401882134,AUD,--,-A$1.78,-A$1.78,--
+"November 8, 2026",Tax,GST: Transaction fee,Order #3401882134,AUD,--,-A$0.33,-A$0.33,--
+"November 8, 2026",Tax,GST: Processing fee,Order #3401882134,AUD,--,-A$0.18,-A$0.18,--
+"November 8, 2026",Fee,Listing fee,Listing #1650000002,AUD,--,-A$0.30,-A$0.30,--
+"November 11, 2026",Sale,Payment for Order #3401882151,Order #3401882151,AUD,A$28.00,--,A$28.00,--
+"November 11, 2026",Fee,Transaction fee: Personalised leather keyring,Order #3401882151,AUD,--,-A$1.82,-A$1.82,--
+"November 11, 2026",Fee,Processing fee,Order #3401882151,AUD,--,-A$1.09,-A$1.09,--
+"November 11, 2026",Tax,GST: Transaction fee,Order #3401882151,AUD,--,-A$0.18,-A$0.18,--
+"November 11, 2026",Tax,GST: Processing fee,Order #3401882151,AUD,--,-A$0.11,-A$0.11,--
+"November 11, 2026",Fee,Listing fee,Listing #1650000003,AUD,--,-A$0.30,-A$0.30,--
+"November 14, 2026",Sale,Payment for Order #3401882168,Order #3401882168,AUD,A$98.00,--,A$98.00,--
+"November 14, 2026",Fee,Transaction fee: Macrame wall hanging,Order #3401882168,AUD,--,-A$5.79,-A$5.79,--
+"November 14, 2026",Fee,Transaction fee: Shipping,Order #3401882168,AUD,--,-A$0.59,-A$0.59,--
+"November 14, 2026",Fee,Processing fee,Order #3401882168,AUD,--,-A$3.19,-A$3.19,--
+"November 14, 2026",Tax,GST: Transaction fee,Order #3401882168,AUD,--,-A$0.64,-A$0.64,--
+"November 14, 2026",Tax,GST: Processing fee,Order #3401882168,AUD,--,-A$0.32,-A$0.32,--
+"November 14, 2026",Fee,Listing fee,Listing #1650000004,AUD,--,-A$0.30,-A$0.30,--
+"November 17, 2026",Sale,Payment for Order #3401882185,Order #3401882185,AUD,A$101.00,--,A$101.00,--
+"November 17, 2026",Fee,Transaction fee: Macrame wall hanging,Order #3401882185,AUD,--,-A$5.79,-A$5.79,--
+"November 17, 2026",Fee,Transaction fee: Shipping,Order #3401882185,AUD,--,-A$0.78,-A$0.78,--
+"November 17, 2026",Fee,Processing fee,Order #3401882185,AUD,--,-A$3.28,-A$3.28,--
+"November 17, 2026",Tax,GST: Transaction fee,Order #3401882185,AUD,--,-A$0.66,-A$0.66,--
+"November 17, 2026",Tax,GST: Processing fee,Order #3401882185,AUD,--,-A$0.33,-A$0.33,--
+"November 17, 2026",Fee,Listing fee,Listing #1650000005,AUD,--,-A$0.30,-A$0.30,--
+"November 19, 2026",Refund,Refund to buyer for Order #3401882185,Order #3401882185,AUD,-A$89.00,A$5.79,-A$83.21,--
+"November 20, 2026",Sale,Payment for Order #3401882202,Order #3401882202,AUD,A$35.00,--,A$35.00,--
+"November 20, 2026",Fee,Transaction fee: Botanical print A3,Order #3401882202,AUD,--,-A$2.28,-A$2.28,--
+"November 20, 2026",Fee,Processing fee,Order #3401882202,AUD,--,-A$1.30,-A$1.30,--
+"November 20, 2026",Tax,GST: Transaction fee,Order #3401882202,AUD,--,-A$0.23,-A$0.23,--
+"November 20, 2026",Tax,GST: Processing fee,Order #3401882202,AUD,--,-A$0.13,-A$0.13,--
+"November 20, 2026",Fee,Listing fee,Listing #1650000006,AUD,--,-A$0.30,-A$0.30,--
+"November 23, 2026",Sale,Payment for Order #3401882219,Order #3401882219,AUD,A$51.00,--,A$51.00,--
+"November 23, 2026",Fee,Transaction fee: Hand-thrown ceramic mug,Order #3401882219,AUD,--,-A$2.73,-A$2.73,--
+"November 23, 2026",Fee,Transaction fee: Shipping,Order #3401882219,AUD,--,-A$0.59,-A$0.59,--
+"November 23, 2026",Fee,Processing fee,Order #3401882219,AUD,--,-A$1.78,-A$1.78,--
+"November 23, 2026",Tax,GST: Transaction fee,Order #3401882219,AUD,--,-A$0.33,-A$0.33,--
+"November 23, 2026",Tax,GST: Processing fee,Order #3401882219,AUD,--,-A$0.18,-A$0.18,--
+"November 23, 2026",Fee,Listing fee,Listing #1650000007,AUD,--,-A$0.30,-A$0.30,--
+"November 14, 2026",Marketing,Etsy Ads,Etsy Ads fees,AUD,--,-A$18.75,-A$18.75,--
+"November 15, 2026",Tax,GST: Etsy Ads,Etsy Ads fees,AUD,--,-A$1.88,-A$1.88,--
+"November 20, 2026",Shipping,Australia Post shipping label,Label #AP77120,AUD,--,-A$11.45,-A$11.45,--
+"November 30, 2026",Deposit,A$287.49 sent to your bank account,,AUD,--,--,--,--
