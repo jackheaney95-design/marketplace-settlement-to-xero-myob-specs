@@ -1,0 +1,13 @@
+*Narration,*Date,Description,*AccountCode,*TaxRate,*Amount,TrackingName1,TrackingOption1
+Amazon settlement 23871459021 (2026-11-01 to 2026-11-15),17/11/2026,Amazon: Gross product sales - AU domestic (GST incl.),200,GST on Income,-569.15,,
+Amazon settlement 23871459021 (2026-11-01 to 2026-11-15),17/11/2026,Amazon: Gross product sales - GST-free export / overseas,200,GST Free Income,-39.90,,
+Amazon settlement 23871459021 (2026-11-01 to 2026-11-15),17/11/2026,Amazon: Shipping & gift-wrap income - AU domestic (GST incl.),210,GST on Income,-9.95,,
+Amazon settlement 23871459021 (2026-11-01 to 2026-11-15),17/11/2026,Amazon: Shipping & gift-wrap income - GST-free export / overseas,210,GST Free Income,-9.95,,
+Amazon settlement 23871459021 (2026-11-01 to 2026-11-15),17/11/2026,Amazon: Promotions & discounts - AU domestic (GST incl.),215,GST on Income,15.00,,
+Amazon settlement 23871459021 (2026-11-01 to 2026-11-15),17/11/2026,Amazon: Marketplace selling fees,404,GST on Expenses,139.52,,
+Amazon settlement 23871459021 (2026-11-01 to 2026-11-15),17/11/2026,Amazon: FBA / fulfilment & postage,425,GST on Expenses,83.19,,
+Amazon settlement 23871459021 (2026-11-01 to 2026-11-15),17/11/2026,Amazon: Advertising,400,GST on Expenses,45.60,,
+Amazon settlement 23871459021 (2026-11-01 to 2026-11-15),17/11/2026,Amazon: Refunds - AU domestic (GST incl.),220,GST on Income,39.90,,
+Amazon settlement 23871459021 (2026-11-01 to 2026-11-15),17/11/2026,Amazon: Reserves held / released,625,BAS Excluded,25.00,,
+Amazon settlement 23871459021 (2026-11-01 to 2026-11-15),17/11/2026,Amazon: Reimbursements & other adjustments,260,BAS Excluded,-18.20,,
+Amazon settlement 23871459021 (2026-11-01 to 2026-11-15),17/11/2026,Amazon settlement deposit 23871459021,615,BAS Excluded,298.94,,
