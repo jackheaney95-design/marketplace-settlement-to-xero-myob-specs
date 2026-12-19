@@ -1,0 +1,19 @@
+Transaction report
+Seller ID,demo-seller-au
+Start date,"Nov 1, 2026"
+End date,"Nov 30, 2026"
+
+Transaction creation date,Type,Order number,Legacy order ID,Buyer username,Ship to country,Net amount,Payout currency,Payout date,Payout ID,Payout method,Payout status,Item ID,Item title,Custom label,Quantity,Item subtotal,Shipping and handling,Seller collected tax,eBay collected tax,Final Value Fee - fixed,Final Value Fee - variable,Regulatory operating fee,International fee,Gross transaction amount,Transaction currency,Description
+"Nov 2, 2026",Order,14-11920-40211,2856000710,buyer_0x,AU,413.07,AUD,--,--,--,--,396401287,Lego 10305 Lion Knights castle,SKU-0,1,479.00,0.00,--,--,-0.30,-64.19,-1.44,--,479.00,AUD,
+"Nov 5, 2026",Order,14-11957-41124,2856100711,buyer_1x,AU,189.52,AUD,--,--,--,--,396411287,Le Creuset 24cm casserole,SKU-1,1,210.00,9.95,--,--,-0.30,-29.47,-0.66,--,219.95,AUD,
+"Nov 8, 2026",Order,14-11994-42037,2856200712,buyer_2x,AU,173.98,AUD,--,--,--,--,396421287,Rode NT-USB microphone (used),SKU-2,1,189.00,12.95,--,--,-0.30,-27.06,-0.61,--,201.95,AUD,
+"Nov 11, 2026",Order,14-12031-42950,2856300713,buyer_3x,AU,189.52,AUD,--,--,--,--,396431287,Le Creuset 24cm casserole,SKU-3,1,210.00,9.95,--,--,-0.30,-29.47,-0.66,--,219.95,AUD,
+"Nov 13, 2026",Refund,14-12031-42950,2856300713,buyer_3x,AU,-190.48,AUD,--,--,--,--,396431287,Le Creuset 24cm casserole,SKU-3,1,-210.00,-9.95,--,--,--,29.47,--,--,-219.95,AUD,Item not as described
+"Nov 14, 2026",Order,14-12068-43863,2856400714,buyer_4x,AU,103.26,AUD,--,--,--,--,396441287,Patagonia Nano Puff jacket M,SKU-4,1,120.00,0.00,--,--,-0.30,-16.08,-0.36,--,120.00,AUD,
+"Nov 17, 2026",Order,14-12105-44776,2856500715,buyer_5x,US,175.35,AUD,--,--,--,--,396451287,Le Creuset 24cm casserole,SKU-5,1,210.00,0.00,--,15.75,-0.30,-30.25,-0.63,-3.47,225.75,AUD,
+"Nov 20, 2026",Order,14-12142-45689,2856600716,buyer_6x,AU,114.43,AUD,--,--,--,--,396461287,Patagonia Nano Puff jacket M,SKU-6,1,120.00,12.95,--,--,-0.30,-17.82,-0.40,--,132.95,AUD,
+"Nov 23, 2026",Order,14-12179-46602,2856700717,buyer_7x,AU,114.43,AUD,--,--,--,--,396471287,Patagonia Nano Puff jacket M,SKU-7,1,120.00,12.95,--,--,-0.30,-17.82,-0.40,--,132.95,AUD,
+"Nov 26, 2026",Order,14-12216-47515,2856800718,buyer_8x,AU,162.80,AUD,--,--,--,--,396481287,Rode NT-USB microphone (used),SKU-8,1,189.00,0.00,--,--,-0.30,-25.33,-0.57,--,189.00,AUD,
+"Nov 20, 2026",Other fee,--,--,--,--,-23.80,AUD,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,-23.80,AUD,Promoted Listings - General fee
+"Nov 21, 2026",Shipping label,--,--,--,--,-14.65,AUD,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,--,-14.65,AUD,Australia Post eParcel label
+"Nov 30, 2026",Payout,--,--,--,--,-1407.43,AUD,"Nov 30, 2026",P-7720193884,Bank account ending 4821,Succeeded,--,--,--,--,--,--,--,--,--,--,--,--,-1407.43,AUD,Payout to bank
